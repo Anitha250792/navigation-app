@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* small helpers */
+html, body, #root { height: 100%; }
+
+
+a { text-decoration: none; }
+
+
+/* small custom tweak for consistent container look */
+.container-card {
+@apply p-6 bg-white rounded-2xl shadow;
+}
